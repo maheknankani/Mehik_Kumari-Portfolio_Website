@@ -1,10 +1,10 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 
 <html lang="en">
 <head>
 <script>
     (function() {
-      console.log('[Splash Redirect Check] Script executing in <head> of home.html...');
+      console.log('[Splash Redirect Check] Script executing in <head> of index.html...');
       try {
         var splashShown = sessionStorage.getItem('splashShown');
         console.log('[Splash Redirect Check] sessionStorage.getItem("splashShown") =>', splashShown);
@@ -12,7 +12,7 @@
           console.log('[Splash Redirect Check] splashShown is missing/false. Redirecting to splash.html now...');
           window.location.replace('splash.html');
         } else {
-          console.log('[Splash Redirect Check] splashShown is true. Proceeding with home.html load.');
+          console.log('[Splash Redirect Check] splashShown is true. Proceeding with index.html load.');
         }
       } catch(e) {
         console.error('[Splash Redirect Check] Error inspecting sessionStorage:', e);
@@ -299,6 +299,9 @@
 <cite>— Mehik Kumari</cite>
 </blockquote>
 </div>
+
+
+
 <div class="about-subsection fade-in">
 <div class="section-header-wrapper">
 <span class="section-tag"><i class="fas fa-graduation-cap"></i> Academic Background</span>
@@ -348,6 +351,20 @@
 </div>
 <p class="cert-sub">Recognized credentials, bootcamp completions, and official tech awards</p>
 <div class="certificates-list">
+<div class="certificate-card fade-in cert-open" data-image="certificates/sante_internship_certificate.jpg" data-title="Sante Private Limited - Frontend Developer Internship Certificate">
+<div class="cert-card-header">
+<div class="cert-icon-badge pearls-badge"><i class="fas fa-certificate"></i></div>
+<span class="cert-type-tag">Frontend Internship</span>
+</div>
+<div class="cert-card-body">
+<h3>Frontend Developer Internship</h3>
+<p class="cert-issuer"><i class="fas fa-building"></i> Sante Pvt Ltd (SEEDship)</p>
+<p class="cert-date"><i class="fas fa-calendar-alt"></i> Sep 28 - Nov 02, 2026</p>
+</div>
+<div class="cert-card-footer">
+<span class="cert-cta-btn"><i class="fas fa-eye"></i> View Certificate &#8599;</span>
+</div>
+</div>
 <div class="certificate-card fade-in cert-open" data-image="certificates/AIESEC – The Billion Rupee Code.jpeg" data-title="AIESEC – The Billion Rupee Code">
 <div class="cert-card-header">
 <div class="cert-icon-badge aiesec-badge">
@@ -420,7 +437,7 @@
 <p class="cert-issuer"><i class="fas fa-cloud"></i> AWS Academy</p>
 </div>
 <div class="cert-card-footer">
-<span class="cert-cta-btn"><i class="fas fa-file-pdf"></i> View Certificate ↗</span>
+<span class="cert-cta-btn"><i class="fas fa-file-pdf"></i> View PDF Certificate ↗</span>
 </div>
 </div>
 <div class="certificate-card fade-in-delayed cert-open" data-image="certificates/Red_Hat certificate.jpg" data-title="Red Hat Linux System Administration">
@@ -435,7 +452,7 @@
 <p class="cert-issuer"><i class="fas fa-server"></i> Red Hat Academy</p>
 </div>
 <div class="cert-card-footer">
-<span class="cert-cta-btn"><i class="fas fa-file-pdf"></i> View Certificate ↗</span>
+<span class="cert-cta-btn"><i class="fas fa-file-pdf"></i> View PDF Certificate ↗</span>
 </div>
 </div>
 <div class="certificate-card fade-in-delayed cert-open" data-image="certificates/Training Workshop on Cybersecurity in the Era of Digitalization Certificate.jpeg" data-title="Training Workshop on Cybersecurity in the Era of Digitalization">
@@ -453,51 +470,51 @@
 <span class="cert-cta-btn"><i class="fas fa-eye"></i> View Certificate ↗</span>
 </div>
 </div>
-<div class="certificate-card fade-in cert-open" data-image="certificates/10Pearls Certificate.jpeg" data-title="10Pearls MERN Stack Internship Certificate">
-<div class="cert-card-header">
-<div class="cert-icon-badge pearls-badge">
-<i class="fas fa-laptop-code"></i>
-</div>
-<span class="cert-type-tag">Full-Stack Internship</span>
-</div>
-<div class="cert-card-body">
-<h3>MERN Stack Internship</h3>
-<p class="cert-issuer"><i class="fas fa-briefcase"></i> 10Pearls</p>
-</div>
-<div class="cert-card-footer">
-<span class="cert-cta-btn"><i class="fas fa-eye"></i> View Certificate ↗</span>
-</div>
-</div>
-<div class="certificate-card fade-in cert-open" data-image="certificates/codealpha interenship certificate.jpg" data-title="CodeAlpha Frontend Development Internship Certificate">
-<div class="cert-card-header">
-<div class="cert-icon-badge pearls-badge">
-<i class="fas fa-laptop-code"></i>
-</div>
-<span class="cert-type-tag">Frontend Development Internship</span>
-</div>
-<div class="cert-card-body">
-<h3>Frontend Development Internship</h3>
-<p class="cert-issuer"><i class="fas fa-briefcase"></i> CodeAlpha</p>
-</div>
-<div class="cert-card-footer">
-<span class="cert-cta-btn"><i class="fas fa-eye"></i> View Certificate ↗</span>
-</div>
-</div>
-<div class="certificate-card fade-in cert-open" data-image="certificates/Mehik Nankani elevo_pathway certificate.jpg" data-title="Elevvo Pathway Frontend Development Internship Certificate">
-<div class="cert-card-header">
-<div class="cert-icon-badge pearls-badge">
-<i class="fas fa-laptop-code"></i>
-</div>
-<span class="cert-type-tag">Frontend Internship</span>
-</div>
-<div class="cert-card-body">
-<h3>Frontend Development Internship</h3>
-<p class="cert-issuer"><i class="fas fa-briefcase"></i> Elevvo Pathway</p>
-</div>
-<div class="cert-card-footer">
-<span class="cert-cta-btn"><i class="fas fa-eye"></i> View Certificate ↗</span>
-</div>
-</div>
+<!-- <div class="certificate-card fade-in cert-open" data-image="certificates/10Pearls Certificate.jpeg" data-title="10Pearls MERN Stack Internship Certificate">
+            <div class="cert-card-header">
+              <div class="cert-icon-badge pearls-badge">
+                <i class="fas fa-laptop-code"></i>
+              </div>
+              <span class="cert-type-tag">Full-Stack Internship</span>
+            </div>
+            <div class="cert-card-body">
+              <h3>MERN Stack Internship</h3>
+              <p class="cert-issuer"><i class="fas fa-briefcase"></i> 10Pearls</p>
+            </div>
+            <div class="cert-card-footer">
+              <span class="cert-cta-btn"><i class="fas fa-eye"></i> View Certificate ↗</span>
+            </div>
+          </div> -->
+<!-- <div class="certificate-card fade-in cert-open" data-image="certificates/codealpha interenship certificate.jpg" data-title="CodeAlpha Frontend Development Internship Certificate">
+            <div class="cert-card-header">
+              <div class="cert-icon-badge pearls-badge">
+                <i class="fas fa-laptop-code"></i>
+              </div>
+              <span class="cert-type-tag">Frontend Development Internship</span>
+            </div>
+            <div class="cert-card-body">
+              <h3>Frontend Development Internship</h3>
+              <p class="cert-issuer"><i class="fas fa-briefcase"></i> CodeAlpha</p>
+            </div>
+            <div class="cert-card-footer">
+              <span class="cert-cta-btn"><i class="fas fa-eye"></i> View Certificate ↗</span>
+            </div>
+          </div> -->
+<!-- <div class="certificate-card fade-in cert-open" data-image="certificates/Mehik Nankani elevo_pathway certificate.jpg" data-title="Elevvo Pathway Frontend Development Internship Certificate">
+            <div class="cert-card-header">
+              <div class="cert-icon-badge pearls-badge">
+                <i class="fas fa-laptop-code"></i>
+              </div>
+              <span class="cert-type-tag">Frontend Internship</span>
+            </div>
+            <div class="cert-card-body">
+              <h3>Frontend Development Internship</h3>
+              <p class="cert-issuer"><i class="fas fa-briefcase"></i> Elevvo Pathway</p>
+            </div>
+            <div class="cert-card-footer">
+              <span class="cert-cta-btn"><i class="fas fa-eye"></i> View Certificate ↗</span>
+            </div>
+          </div> -->
 </div>
 </div>
 </section>
@@ -518,8 +535,9 @@
 </div>
 <div class="work-experience-meta">
 <span class="work-experience-type">On-site Internship</span>
-<span class="work-experience-duration"><i class="fas fa-calendar-alt"></i> 2026</span>
+<span class="work-experience-duration"><i class="fas fa-calendar-alt"></i> Sep 28 - Nov 02, 2026</span>
 <span class="work-experience-duration"><i class="fas fa-map-marker-alt"></i> Shahrah-e-Faisal, Karachi</span>
+<button type="button" class="work-exp-cert-icon cert-open" data-image="certificates/sante_internship_certificate.jpg" data-title="Sante Private Limited - Frontend Developer Internship Certificate" title="View Certificate"><i class="fas fa-arrow-up-right-from-square"></i></button>
 </div>
 </div>
 <ul class="work-experience-bullets">
@@ -643,6 +661,12 @@
 <button class="skills-tab-btn" data-filter="backend">
 <i class="fas fa-server"></i> Backend &amp; DB
         </button>
+<button class="skills-tab-btn" data-filter="testing">
+<i class="fas fa-vial"></i> Software Testing &amp; QA
+        </button>
+<button class="skills-tab-btn" data-filter="deployment">
+<i class="fas fa-cloud-upload-alt"></i> Deployment
+        </button>
 <button class="skills-tab-btn" data-filter="design">
 <i class="fas fa-palette"></i> UI/UX Design
         </button>
@@ -751,6 +775,107 @@
 </div>
 <div class="skill-meter-track">
 <div class="skill-meter-fill" data-width="85%"></div>
+</div>
+</div>
+<!-- SOFTWARE TESTING & QA SKILLS -->
+<div class="modern-skill-card" data-category="testing">
+<div class="skill-card-top">
+<div class="skill-icon-badge manual-bg"><i class="fas fa-clipboard-check"></i></div>
+<div class="skill-info">
+<h4>Manual Testing</h4>
+</div>
+</div>
+<div class="skill-meter-track">
+<div class="skill-meter-fill" data-width="90%"></div>
+</div>
+</div>
+<div class="modern-skill-card" data-category="testing">
+<div class="skill-card-top">
+<div class="skill-icon-badge testcase-bg"><i class="fas fa-tasks"></i></div>
+<div class="skill-info">
+<h4>Test Case Design</h4>
+</div>
+</div>
+<div class="skill-meter-track">
+<div class="skill-meter-fill" data-width="88%"></div>
+</div>
+</div>
+<div class="modern-skill-card" data-category="testing">
+<div class="skill-card-top">
+<div class="skill-icon-badge testdoc-bg"><i class="fas fa-file-alt"></i></div>
+<div class="skill-info">
+<h4>Test Documentation</h4>
+</div>
+</div>
+<div class="skill-meter-track">
+<div class="skill-meter-fill" data-width="85%"></div>
+</div>
+</div>
+<div class="modern-skill-card" data-category="testing">
+<div class="skill-card-top">
+<div class="skill-icon-badge functional-bg"><i class="fas fa-check-double"></i></div>
+<div class="skill-info">
+<h4>Functional Testing</h4>
+</div>
+</div>
+<div class="skill-meter-track">
+<div class="skill-meter-fill" data-width="88%"></div>
+</div>
+</div>
+<div class="modern-skill-card" data-category="testing">
+<div class="skill-card-top">
+<div class="skill-icon-badge apitest-bg"><i class="fas fa-network-wired"></i></div>
+<div class="skill-info">
+<h4>API Testing</h4>
+</div>
+</div>
+<div class="skill-meter-track">
+<div class="skill-meter-fill" data-width="90%"></div>
+</div>
+</div>
+<div class="modern-skill-card" data-category="testing">
+<div class="skill-card-top">
+<div class="skill-icon-badge postman-bg"><i class="fas fa-paper-plane"></i></div>
+<div class="skill-info">
+<h4>Postman</h4>
+</div>
+</div>
+<div class="skill-meter-track">
+<div class="skill-meter-fill" data-width="92%"></div>
+</div>
+</div>
+<!-- DEPLOYMENT SKILLS -->
+<div class="modern-skill-card" data-category="deployment">
+<div class="skill-card-top">
+<div class="skill-icon-badge vercel-bg"><i class="fas fa-cloud-upload-alt"></i></div>
+<div class="skill-info">
+<h4>Vercel</h4>
+</div>
+</div>
+<div class="skill-meter-track">
+<div class="skill-meter-fill" data-width="90%"></div>
+</div>
+</div>
+<div class="modern-skill-card" data-category="deployment">
+<div class="skill-card-top">
+<div class="skill-icon-badge render-bg"><i class="fas fa-server"></i></div>
+<div class="skill-info">
+<h4>Render</h4>
+</div>
+</div>
+<div class="skill-meter-track">
+<div class="skill-meter-fill" data-width="85%"></div>
+</div>
+</div>
+<div class="modern-skill-card" data-category="deployment">
+<div class="skill-card-top">
+<div class="skill-icon-badge aws-bg"><i class="fab fa-aws"></i></div>
+<div class="skill-info">
+<h4>AWS (EC2, S3)</h4>
+</div>
+</div>
+<div class="skill-meter-track">
+<div class="skill-meter-fill" data-width="82%"></div>
 </div>
 </div>
 <!-- UI/UX DESIGN SKILLS -->

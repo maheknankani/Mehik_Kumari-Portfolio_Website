@@ -62,21 +62,13 @@
       margin-bottom: 3rem;
     }
 
-    /* 5 cards: 3 top row, 2 bottom centered */
+    /* Responsive skills grid */
     .skills-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
       gap: 1.5rem;
-      max-width: 1080px;
+      max-width: 1160px;
       margin: 0 auto;
-    }
-
-    .card:nth-child(4) {
-      grid-column: 1;
-    }
-
-    .card:nth-child(5) {
-      grid-column: 2;
     }
 
     .card {
@@ -308,6 +300,89 @@
         <div class="bar-track">
           <div class="bar-fill" data-width="80"></div>
         </div>
+      </div>
+    </div>
+
+    <!-- Software Testing & QA -->
+    <div class="card" data-delay="150">
+      <div class="card-header">
+        <div class="card-icon"><i class="fas fa-vial"></i></div>
+        <span class="card-title">Software Testing &amp; QA</span>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label-row"><span class="skill-name">Manual Testing</span><span class="skill-pct">90%</span></div>
+        <div class="bar-track">
+          <div class="bar-fill" data-width="90"></div>
+        </div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label-row"><span class="skill-name">Test Case Design</span><span class="skill-pct">88%</span></div>
+        <div class="bar-track">
+          <div class="bar-fill" data-width="88"></div>
+        </div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label-row"><span class="skill-name">Test Documentation</span><span class="skill-pct">85%</span></div>
+        <div class="bar-track">
+          <div class="bar-fill" data-width="85"></div>
+        </div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label-row"><span class="skill-name">Functional Testing</span><span class="skill-pct">88%</span></div>
+        <div class="bar-track">
+          <div class="bar-fill" data-width="88"></div>
+        </div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label-row"><span class="skill-name">API Testing</span><span class="skill-pct">90%</span></div>
+        <div class="bar-track">
+          <div class="bar-fill" data-width="90"></div>
+        </div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label-row"><span class="skill-name">Postman</span><span class="skill-pct">92%</span></div>
+        <div class="bar-track">
+          <div class="bar-fill" data-width="92"></div>
+        </div>
+      </div>
+      <div class="pills" style="margin-top: 0.5rem;">
+        <span class="pill">Manual Testing</span>
+        <span class="pill">Test Case Design</span>
+        <span class="pill">Test Documentation</span>
+        <span class="pill">Functional Testing</span>
+        <span class="pill">API Testing</span>
+        <span class="pill">Postman</span>
+      </div>
+    </div>
+
+    <!-- Deployment -->
+    <div class="card" data-delay="180">
+      <div class="card-header">
+        <div class="card-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+        <span class="card-title">Deployment</span>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label-row"><span class="skill-name">Vercel</span><span class="skill-pct">90%</span></div>
+        <div class="bar-track">
+          <div class="bar-fill" data-width="90"></div>
+        </div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label-row"><span class="skill-name">Render</span><span class="skill-pct">85%</span></div>
+        <div class="bar-track">
+          <div class="bar-fill" data-width="85"></div>
+        </div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label-row"><span class="skill-name">AWS (EC2, S3)</span><span class="skill-pct">82%</span></div>
+        <div class="bar-track">
+          <div class="bar-fill" data-width="82"></div>
+        </div>
+      </div>
+      <div class="pills" style="margin-top: 0.5rem;">
+        <span class="pill">Vercel</span>
+        <span class="pill">Render</span>
+        <span class="pill">AWS (EC2, S3)</span>
       </div>
     </div>
 
