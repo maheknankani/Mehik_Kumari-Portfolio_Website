@@ -4704,6 +4704,7 @@ body.theme-dark .modern-skill-card:hover {
 .express-bg { background: linear-gradient(135deg, #475569, #1e293b); }
 .mongo-bg { background: linear-gradient(135deg, #47a248, #166534); }
 .api-bg { background: linear-gradient(135deg, #0ea5e9, #4f46e5); }
+.aspnet-bg { background: linear-gradient(135deg, #512bd4, #7c3aed); }
 .figma-bg { background: linear-gradient(135deg, #f24e1e, #a855f7); }
 .illustrator-bg { background: linear-gradient(135deg, #ff9a00, #b45309); }
 .ux-bg { background: linear-gradient(135deg, #ec4899, #8b5cf6); }
@@ -8483,6 +8484,7 @@ section.is-visible,
 .express-bg { background: rgba(168, 178, 209, 0.15); color: #cbd5e1; border: 1px solid rgba(203, 213, 225, 0.3); }
 .mongo-bg { background: rgba(71, 162, 72, 0.15); color: #47a248; border: 1px solid rgba(71, 162, 72, 0.3); }
 .api-bg { background: rgba(168, 85, 247, 0.15); color: #c084fc; border: 1px solid rgba(192, 132, 252, 0.3); }
+.aspnet-bg { background: rgba(124, 58, 237, 0.15); color: #a78bfa; border: 1px solid rgba(167, 139, 250, 0.35); }
 .figma-bg { background: rgba(242, 78, 30, 0.15); color: #f24e1e; border: 1px solid rgba(242, 78, 30, 0.3); }
 .illustrator-bg { background: rgba(255, 154, 0, 0.15); color: #ff9a00; border: 1px solid rgba(255, 154, 0, 0.3); }
 .git-bg { background: rgba(240, 80, 50, 0.15); color: #f05032; border: 1px solid rgba(240, 80, 50, 0.3); }
